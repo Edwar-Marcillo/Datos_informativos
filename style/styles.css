@@ -1,0 +1,36 @@
+
+
+
+.datosContenedor{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: red;
+    width: auto;
+    height: 200px;
+}
+
+.datosImagen{  
+    /* background-color: yellow;
+    width: 80px;
+    height: 80px; */
+}
+
+.datosH2{
+    font-family: "Playwrite NZ Basic Guides", cursive;
+    color: white;
+    font-size: 20px;
+}
+
+.datosBoton{
+    /* background-color: green;
+    width: 80px;
+    height: 80px; */
+
+}
+
+.botonDatos {
+    background-color: 	#25d366;
+    color: white;
+    font-size: 14px;
+}
